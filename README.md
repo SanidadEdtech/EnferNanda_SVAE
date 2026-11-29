@@ -16,7 +16,7 @@ Enfermeras y enfermeros de emergencias extrahospitalarias, y estudiantes de Enfe
 - Priorización por la secuencia XABCDE
 - Pensado para entrenar el razonamiento diagnóstico en el entorno prehospitalario
 
-> ⚠️ Herramienta de uso exclusivamente educativo. No es un producto sanitario ni sustituye el juicio clínico.
+> ⚠️ **Aplicación con finalidad educativa.** No es una herramienta de diagnóstico ni de ayuda a la decisión clínica, no es un producto sanitario y no sustituye el juicio clínico ni los protocolos asistenciales. Consulta el [aviso legal y condiciones de uso](AVISO_LEGAL.md).
 
 ## Tecnología
 
